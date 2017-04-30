@@ -1,0 +1,2 @@
+Welcome to the SuperTechTweaks wiki!
+For a sample ore script, see the [testing script](https://github.com/16ColorGames/SuperTechTweaks/blob/master/run/config/supertechtweaks/ores.json). This script was created for a pack with tinkers construct, TAIGA, and Mekanism, as well as several others.
